@@ -32,7 +32,7 @@ variable {
 
 variable {
   name = is_main_server
-  value = false
+  value = true
   reset_on_launch = false
 }
 
@@ -56,7 +56,7 @@ variable {
 
 variable {
   name = current_server
-  value = bte-asean
+  value = bte-admin
   reset_on_launch = false
 }
 

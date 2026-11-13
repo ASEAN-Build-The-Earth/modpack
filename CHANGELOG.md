@@ -13,6 +13,7 @@
 ### Changed
 
 * Enabled FancyMenu modpack-mode to hide configuration ui's
+* Updated to Minecraft 26.3
 
 ## 0.2.0
 
