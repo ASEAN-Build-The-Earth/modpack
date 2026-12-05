@@ -4,7 +4,7 @@
         "26.3"
     ],
     "loaders": {
-        "fabric": "0.19.3"
+        "fabric": "0.20.1"
     },
     "projects": [
         {
