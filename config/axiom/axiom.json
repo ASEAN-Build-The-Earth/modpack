@@ -1,5 +1,6 @@
 {
   "keybinds": {
+    "useVanillaMovement": true,
     "regularKeybinds": {
       "rotateCamera": "mouseright",
       "pickBlock": "ctrl+mouseleft",
@@ -211,6 +212,7 @@
     "tallGrassIsActuallyNotTall": false,
     "disableChunkRenderOverrider": false,
     "hadEditorUIOpen": false,
-    "blueprintBrowserDirSize": 175
+    "blueprintBrowserDirSize": 175,
+    "usedBuilderToolFill": false
   }
 }
