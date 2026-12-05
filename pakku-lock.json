@@ -2254,6 +2254,86 @@
             ]
         },
         {
+            "pakku_id": "m68k5cyaxU07luUq",
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "unique-bright",
+                "modrinth": "unique-bright"
+            },
+            "name": {
+                "curseforge": "Unique Bright",
+                "modrinth": "Unique Bright"
+            },
+            "id": {
+                "curseforge": "1673837",
+                "modrinth": "CY2WmypB"
+            },
+            "redistributable": false,
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Unique-Bright-Lite-1.20.2-26.x.zip",
+                    "mc_versions": [
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "1.21.10",
+                        "1.21.11",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/CY2WmypB/versions/NyDQIWWO/Unique Bright - Lite - 1.20.2-26.x.zip",
+                    "id": "NyDQIWWO",
+                    "parent_id": "CY2WmypB",
+                    "hashes": {
+                        "sha512": "07d6e1b830ff029514a0c3f37823afc647d98cd638b14407bd5b1b359b4f5f32c460bfd967dd2d1037a6592b5f3c588dcb08350df597ae181cb8f4fde5b1e134",
+                        "sha1": "dad3c5c16eba9df918873ea75299d7ff087c58b5"
+                    },
+                    "required_dependencies": [],
+                    "size": 7207871,
+                    "date_published": "2026-11-13T03:24:20.617716Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "Unique-Bright-Lite-1.20.2-26.x.zip",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9585/654/Unique-Bright-Lite-1.20.2-26.x.zip",
+                    "id": "9585654",
+                    "parent_id": "1673837",
+                    "hashes": {
+                        "sha1": "dad3c5c16eba9df918873ea75299d7ff087c58b5",
+                        "md5": "16bbf3b691c462a45a4f44b3be29c6c8"
+                    },
+                    "required_dependencies": [],
+                    "size": 7207871,
+                    "date_published": "2026-11-13T03:29:44Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "otYFtOV9zdhtkgFV",
             "type": "RESOURCE_PACK",
             "side": "CLIENT",
@@ -2273,7 +2353,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Unique Dark - Lite - 1.20.2-26.x.zip",
+                    "file_name": "Unique-Dark-Lite-1.20.2-26.x.zip",
                     "mc_versions": [
                         "1.20.2",
                         "1.20.3",
