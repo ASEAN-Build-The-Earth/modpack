@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796497301104
+  last_edited_time = 1796763732038
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -1534,7 +1534,7 @@ element {
 
 element {
   interactable = false
-  source = v26.3-1.3.0
+  source = BTE {"placeholder":"mcversion"}-{"placeholder":"json","values":{"source":"/config/fancymenu/profile.json","json_path":"$.version"}}
   source_mode = direct
   shadow = true
   enable_scrolling = false
@@ -1572,7 +1572,7 @@ element {
   anchor_point = bottom-left
   x = 28
   y = -15
-  width = 66
+  width = 128
   height = 15
   stay_on_screen = false
   element_loading_requirement_container_identifier = b33fe7de-d2b5-4fc4-91f3-e6454ff934e4-1796496671866
@@ -1590,7 +1590,7 @@ element {
   in_editor_color = #FFC800FF
   advanced_posx = -2147483648
   advanced_posy = -2147483648
-  advanced_width = -2147483648
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"text_width","values":{"text":"BTE {"placeholder":"mcversion"}-{"placeholder":"json","values":{"source":"/config/fancymenu/profile.json","json_path":"$.version"}}"}} + 10"}}
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
