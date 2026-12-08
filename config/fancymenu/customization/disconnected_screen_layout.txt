@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = disconnected_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796554749323
+  last_edited_time = 1796770335764
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -1010,7 +1010,8 @@ element {
   height = 30
   stay_on_screen = true
   element_loading_requirement_container_identifier = 2e1280c0-65a1-4f35-8a15-15bca657effd-1781535181215
-  [loading_requirement_container_meta:2e1280c0-65a1-4f35-8a15-15bca657effd-1781535181215] = [groups:][instances:]
+  [loading_requirement_container_meta:2e1280c0-65a1-4f35-8a15-15bca657effd-1781535181215] = [groups:][instances:02b45e7a-d0cc-4d1c-84f2-245013ce573e-1796770280256;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:02b45e7a-d0cc-4d1c-84f2-245013ce573e-1796770280256] = server_ip:{"placeholder": "json","values": {"source": "/config/fancymenu/assets/buildteams.json","json_path": "$.{"placeholder": "getvariable","values": {"name": "current_server"}}.ip"}}
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
