@@ -1,5 +1,8 @@
 .vscode/
 .idea/
+mods/
+resourcepacks/
+shaderpacks/
 
 # Pakku
 build/

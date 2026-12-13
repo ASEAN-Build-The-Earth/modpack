@@ -1,7 +1,7 @@
 {
     "bte-nyc": {
         "name": "BTE New York City",
-        "ip":
+        "ip": 
             "nyc.buildtheearth.net"
         ,
         "version": "1.21.10",
@@ -9,7 +9,7 @@
     },
     "bte-usa": {
         "name": "BTE USA",
-        "ip":
+        "ip": 
             "nabte.net"
         ,
         "version": "1.21.10",
@@ -17,7 +17,7 @@
     },
     "bte-german": {
         "name": "Build The Earth Germany",
-        "ip":
+        "ip": 
             "bte-germany.de"
         ,
         "version": "1.21.10",
@@ -25,7 +25,7 @@
     },
     "bte-teamcis": {
         "name": "TeamCIS | СНГ",
-        "ip":
+        "ip": 
             "buildtheearth.ru"
         ,
         "version": "1.21.4",
@@ -33,7 +33,7 @@
     },
     "bte-jersey": {
         "name": "Build New Jersey",
-        "ip":
+        "ip": 
             "hub.andromedacraft.com"
         ,
         "version": "1.21.10",
@@ -41,7 +41,7 @@
     },
     "bte-norbal": {
         "name": "Nordic + Baltic",
-        "ip":
+        "ip": 
             "nordicbalticbte.net"
         ,
         "version": "1.21.10",
@@ -49,7 +49,7 @@
     },
     "bte-alps": {
         "name": "Alps BTE (AT/CH/LI)",
-        "ip":
+        "ip": 
             "mc.alps-bte.com"
         ,
         "version": "1.21.10",
@@ -57,7 +57,7 @@
     },
     "bte-france": {
         "name": "BTE France",
-        "ip":
+        "ip": 
             "btefrance.fr"
         ,
         "version": "1.21.10",
@@ -65,7 +65,7 @@
     },
     "bte-benelux": {
         "name": "Build Benelux",
-        "ip":
+        "ip": 
             "bnlx.buildtheearth.net"
         ,
         "version": "1.21.11",
@@ -73,7 +73,7 @@
     },
     "bte-poland": {
         "name": "BTE Poland",
-        "ip":
+        "ip": 
             "bte-poland.pl"
         ,
         "version": "1.21.11",
@@ -81,7 +81,7 @@
     },
     "bte-canada": {
         "name": "BTE Canada",
-        "ip":
+        "ip": 
             "btecanada.net"
         ,
         "version": "1.21.10",
@@ -89,7 +89,7 @@
     },
     "bte-iberia": {
         "name": "Build Iberia",
-        "ip":
+        "ip": 
             "ib.buildtheearth.net"
         ,
         "version": "1.21.11",
@@ -97,7 +97,7 @@
     },
     "bte-italia": {
         "name": "Build The Earth Italia (1:1)",
-        "ip":
+        "ip": 
             "mc.bteitalia.it"
         ,
         "version": "1.21.10",
@@ -105,7 +105,7 @@
     },
     "bte-uk": {
         "name": "Build the UK",
-        "ip":
+        "ip": 
             "btuk.org"
         ,
         "version": "1.21.10",
@@ -113,7 +113,7 @@
     },
     "bte-parks": {
         "name": "BTE Theme Parks",
-        "ip":
+        "ip": 
             "parks.buildtheearth.net"
         ,
         "version": "1.21.11",
@@ -121,7 +121,7 @@
     },
     "bte-czech": {
         "name": "BTE Team Czechoslovakia",
-        "ip":
+        "ip": 
             "czsk.buildtheearth.net"
         ,
         "version": "1.21.10",
@@ -129,7 +129,7 @@
     },
     "bte-turkey": {
         "name": "Build The Earth Turkey",
-        "ip":
+        "ip": 
             "bteturkey.net"
         ,
         "version": "1.21.11",
@@ -137,7 +137,7 @@
     },
     "bte-oceania": {
         "name": "Oceania Build Team",
-        "ip":
+        "ip": 
             "hub.bteoce.com"
         ,
         "version": "1.21.11",
@@ -163,7 +163,7 @@
     },
     "bte-japan": {
         "name": "BTE Japan",
-        "ip":
+        "ip": 
             "bte-japan.xtremcraft.fr:12013"
         ,
         "version": "1.21.10",
@@ -171,7 +171,7 @@
     },
     "bte-hkmu": {
         "name": "BTE Hong Kong-Macau",
-        "ip":
+        "ip": 
             "play.btehkmu.com"
         ,
         "version": "1.21.10",
@@ -179,7 +179,7 @@
     },
     "bte-balkans": {
         "name": "BTE Balkans",
-        "ip":
+        "ip": 
             "mc.btebalkans.com"
         ,
         "version": "1.21.8",
@@ -187,7 +187,7 @@
     },
     "bte-chile": {
         "name": "BuildTheEarth Chile",
-        "ip":
+        "ip": 
             "bteconosur.com"
         ,
         "version": "1.21.10",
@@ -195,7 +195,7 @@
     },
     "bte-africa": {
         "name": "Africa Rebuilt",
-        "ip":
+        "ip": 
             "afr.buildtheearth.net"
         ,
         "version": "1.21.10",
@@ -203,7 +203,7 @@
     },
     "bte-middleeast": {
         "name": "BTE Middle East",
-        "ip":
+        "ip": 
             "me.buildtheearth.net"
         ,
         "version": "1.21.11",
@@ -211,7 +211,7 @@
     },
     "bte-mexico": {
         "name": "BTE Mexico & Central America",
-        "ip":
+        "ip": 
             "btemexca.net"
         ,
         "version": "1.21.11",
@@ -219,7 +219,7 @@
     },
     "bte-argentina": {
         "name": "BTE Argentina",
-        "ip":
+        "ip": 
             "bteconosur.com"
         ,
         "version": "1.21.10",
@@ -227,7 +227,7 @@
     },
     "bte-hungary": {
         "name": "Build Team Hungary",
-        "ip":
+        "ip": 
             "hun.buildtheearth.net"
         ,
         "version": "1.21.7",
@@ -235,7 +235,7 @@
     },
     "bte-northamerica": {
         "name": "BTE North Latin America",
-        "ip":
+        "ip": 
             "btenla.net"
         ,
         "version": "1.12.2",
@@ -243,7 +243,7 @@
     },
     "bte-ukraine": {
         "name": "BTE Ukraine",
-        "ip":
+        "ip": 
             "bteukraine.com"
         ,
         "version": "1.21.4",
@@ -251,7 +251,7 @@
     },
     "bte-korea": {
         "name": "BTE Korea",
-        "ip":
+        "ip": 
             "buildtheearth.asia"
         ,
         "version": "1.21.4",
@@ -259,7 +259,7 @@
     },
     "bte-israel": {
         "name": "BTE Israel",
-        "ip":
+        "ip": 
             "buildisrael.es"
         ,
         "version": "26.1.2",
@@ -267,7 +267,7 @@
     },
     "bte-peru": {
         "name": "BuildTheEarth: Perú",
-        "ip":
+        "ip": 
             "bteconosur.com"
         ,
         "version": "1.21.10",
@@ -275,7 +275,7 @@
     },
     "bte-southasia": {
         "name": "BuildTheEarth South Asia",
-        "ip":
+        "ip": 
             "buildtheearth.net"
         ,
         "version": "1.12.2",
@@ -283,7 +283,7 @@
     },
     "bte-china": {
         "name": "BTE Mainland China",
-        "ip":
+        "ip": 
             "btechina.oddblox.net"
         ,
         "version": "1.21.8",
@@ -303,7 +303,7 @@
     },
     "bte-bolivia": {
         "name": "BuildTheEarth: Bolivia",
-        "ip":
+        "ip": 
             "bteconosur.com"
         ,
         "version": "1.21.10",
@@ -311,7 +311,7 @@
     },
     "bte-military": {
         "name": "Military Builders",
-        "ip":
+        "ip": 
             "buildtheearth.net"
         ,
         "version": "1.21.10",
@@ -319,7 +319,7 @@
     },
     "bte-admin": {
         "name": "BuildTheEarth.net",
-        "ip":
+        "ip": 
             "buildtheearth.net"
         ,
         "version": "1.21.10",
@@ -327,7 +327,7 @@
     },
     "bte-event": {
         "name": "BTE Event",
-        "ip":
+        "ip": 
             "event.buildtheearth.net"
         ,
         "version": "1.21.10",

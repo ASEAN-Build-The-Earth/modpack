@@ -3,9 +3,6 @@ type = customizablemenus
 net.minecraft.client.gui.screens.PauseScreen {
 }
 
-com.viaversion.viafabricplus.screen.impl.ProtocolSelectionScreen {
-}
-
 net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen {
 }
 
@@ -60,9 +57,18 @@ com.moulberry.flashback.screen.SaveReplayScreen {
 net.minecraft.client.gui.screens.ManageServerScreen {
 }
 
-com.replaymod.lib.de.johni0702.minecraft.gui.container.AbstractGuiScreen$MinecraftGuiScreen {
+com.terraformersmc.modmenu.gui.ModsScreen {
 }
 
-com.terraformersmc.modmenu.gui.ModsScreen {
+com.viaversion.viafabricplus.screen.impl.ViaFabricPlusScreen {
+}
+
+net.minecraft.client.gui.screens.AccessibilityOnboardingScreen {
+}
+
+com.viaversion.viafabricplus.screen.impl.serverlist.ServerListsScreen {
+}
+
+com.viaversion.viafabricplus.screen.impl.PerServerVersionScreen {
 }
 

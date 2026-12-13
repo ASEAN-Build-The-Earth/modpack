@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "id": "my_profile_540cbe",
+  "title": "BTE 26.4",
+  "version": "0.3.1-DEV",
+  "authors": [
+    "CHR7S"
+  ],
+  "description": "Fix the Multiplay issues",
+  "links": [],
+  "fancymenu_version": "3.11.0"
+}
